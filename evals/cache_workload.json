@@ -1,0 +1,36 @@
+{
+  "description": "Cache benchmark workload: the 15 golden_dataset.json questions, then one natural rewording of each (as a different user might ask it). Every query runs in a fresh thread. Paraphrases were written once and not tuned against the cache threshold.",
+  "queries": [
+    {"id": 1, "kind": "original", "q": "How do you start Redis for a Kubernetes work queue?"},
+    {"id": 2, "kind": "original", "q": "What does the parallelism field do in the Kubernetes job-wq-2 manifest?"},
+    {"id": 3, "kind": "original", "q": "How do you fill the Redis work queue with tasks using the CLI?"},
+    {"id": 4, "kind": "original", "q": "What is the difference between HPA and VPA in Kubernetes?"},
+    {"id": 5, "kind": "original", "q": "How do you install the Metrics Server for Kubernetes pod autoscaling?"},
+    {"id": 6, "kind": "original", "q": "Which kubectl commands confirm that the Metrics Server is collecting data?"},
+    {"id": 7, "kind": "original", "q": "What Databricks CLI command retrieves the details of a specific job?"},
+    {"id": 8, "kind": "original", "q": "When should you use the Databricks REST API instead of the CLI or SDK?"},
+    {"id": 9, "kind": "original", "q": "What are the three main developer tools for managing Databricks jobs programmatically?"},
+    {"id": 10, "kind": "original", "q": "What are the valid restart policy values for a Kubernetes Job pod?"},
+    {"id": 11, "kind": "original", "q": "What are the completions and parallelism fields in a Kubernetes Job spec?"},
+    {"id": 12, "kind": "original", "q": "Which Kubernetes API group does a Job resource belong to?"},
+    {"id": 13, "kind": "original", "q": "How do you start a local Kubernetes cluster using Minikube?"},
+    {"id": 14, "kind": "original", "q": "What kubectl command checks the status of a running Kubernetes Job?"},
+    {"id": 15, "kind": "original", "q": "How do you verify that the core Kubernetes components are running after starting Minikube?"},
+
+    {"id": 1, "kind": "paraphrase", "q": "What's the way to launch a Redis instance to back a Kubernetes job work queue?"},
+    {"id": 2, "kind": "paraphrase", "q": "In the job-wq-2 example, what is the parallelism setting used for?"},
+    {"id": 3, "kind": "paraphrase", "q": "Using the redis CLI, how do I push work items into the queue?"},
+    {"id": 4, "kind": "paraphrase", "q": "How does horizontal pod autoscaling differ from vertical pod autoscaling?"},
+    {"id": 5, "kind": "paraphrase", "q": "What are the steps to deploy Metrics Server so pods can autoscale?"},
+    {"id": 6, "kind": "paraphrase", "q": "How can I check with kubectl that Metrics Server is actually reporting metrics?"},
+    {"id": 7, "kind": "paraphrase", "q": "Which databricks CLI command shows me the details for one particular job?"},
+    {"id": 8, "kind": "paraphrase", "q": "In what situations is the Databricks REST API a better choice than the CLI or the SDK?"},
+    {"id": 9, "kind": "paraphrase", "q": "Which developer tools can I use to manage Databricks jobs from code?"},
+    {"id": 10, "kind": "paraphrase", "q": "Which restartPolicy values are allowed for pods created by a Kubernetes Job?"},
+    {"id": 11, "kind": "paraphrase", "q": "Explain the completions and parallelism settings of a Job specification."},
+    {"id": 12, "kind": "paraphrase", "q": "What API group is the Kubernetes Job kind part of?"},
+    {"id": 13, "kind": "paraphrase", "q": "How can I spin up a Kubernetes cluster locally with minikube?"},
+    {"id": 14, "kind": "paraphrase", "q": "How do I see whether my Kubernetes Job is still running or finished using kubectl?"},
+    {"id": 15, "kind": "paraphrase", "q": "After the cluster starts, how can I confirm the control plane components are up?"}
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "run_at": "2026-11-22T15:15:28+00:00",
+  "samples": 15,
+  "corpus": {
+    "total_chunks": 970,
+    "noisy_chunks": 873,
+    "relevant_chunks": 97
+  },
+  "config": {
+    "k": 5,
+    "candidates": 15,
+    "match_threshold": 0.6,
+    "embedding": "gemini-embedding-2-preview",
+    "reranker": "FlashRank default"
+  },
+  "baseline": {
+    "Recall@5": 0.9,
+    "Hit@5": 0.9333,
+    "MRR@5": 0.9,
+    "Noise@5": 0.0
+  },
+  "reranked": {
+    "Recall@5": 0.9667,
+    "Hit@5": 1.0,
+    "MRR@5": 0.8556,
+    "Noise@5": 0.0
+  },
+  "recall_delta_points": 6.67,
+  "recall_delta_relative_pct": 7.41,
+  "median_rerank_ms": 57.7,
+  "per_sample": [
+    {
+      "id": 1,
+      "question": "How do you start Redis for a Kubernetes work queue?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 2794.9
+    },
+    {
+      "id": 2,
+      "question": "What does the parallelism field do in the Kubernetes job-wq-2 manifest?",
+      "baseline": {
+        "recall": 0.5,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 0.5,
+        "hit": 1.0,
+        "rr": 0.3333333333333333,
+        "noise": 0.0
+      },
+      "rerank_ms": 82.8
+    },
+    {
+      "id": 3,
+      "question": "How do you fill the Redis work queue with tasks using the CLI?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 75.0
+    },
+    {
+      "id": 4,
+      "question": "What is the difference between HPA and VPA in Kubernetes?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 0.5,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 0.5,
+        "noise": 0.0
+      },
+      "rerank_ms": 63.4
+    },
+    {
+      "id": 5,
+      "question": "How do you install the Metrics Server for Kubernetes pod autoscaling?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 0.5,
+        "noise": 0.0
+      },
+      "rerank_ms": 55.6
+    },
+    {
+      "id": 6,
+      "question": "Which kubectl commands confirm that the Metrics Server is collecting data?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 49.2
+    },
+    {
+      "id": 7,
+      "question": "What Databricks CLI command retrieves the details of a specific job?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 58.4
+    },
+    {
+      "id": 8,
+      "question": "When should you use the Databricks REST API instead of the CLI or SDK?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 57.7
+    },
+    {
+      "id": 9,
+      "question": "What are the three main developer tools for managing Databricks jobs programmatically?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 56.0
+    },
+    {
+      "id": 10,
+      "question": "What are the valid restart policy values for a Kubernetes Job pod?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 44.5
+    },
+    {
+      "id": 11,
+      "question": "What are the completions and parallelism fields in a Kubernetes Job spec?",
+      "baseline": {
+        "recall": 0.0,
+        "hit": 0.0,
+        "rr": 0.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 69.6
+    },
+    {
+      "id": 12,
+      "question": "Which Kubernetes API group does a Job resource belong to?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 40.4
+    },
+    {
+      "id": 13,
+      "question": "How do you start a local Kubernetes cluster using Minikube?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 0.5,
+        "noise": 0.0
+      },
+      "rerank_ms": 44.0
+    },
+    {
+      "id": 14,
+      "question": "What kubectl command checks the status of a running Kubernetes Job?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 74.7
+    },
+    {
+      "id": 15,
+      "question": "How do you verify that the core Kubernetes components are running after starting Minikube?",
+      "baseline": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "reranked": {
+        "recall": 1.0,
+        "hit": 1.0,
+        "rr": 1.0,
+        "noise": 0.0
+      },
+      "rerank_ms": 44.5
+    }
+  ]
+}
